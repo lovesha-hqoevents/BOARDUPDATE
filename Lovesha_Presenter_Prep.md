@@ -39,21 +39,23 @@ Two neighbors drive EVs. One charges overnight. The other has **20 minutes befor
 >
 > We're looking at two Maryland communities outside Washington, D.C. Potomac is in Montgomery County. Upper Marlboro is in Prince George's County. We want to know how artificial intelligence could help counties decide where to put chargers, what kind to install and whose needs they're still missing.
 
-## Slide 2 · 8.4 times as many plug-ins · 1:00 – 1:50
+## Slide 2 · 8.4 times as many plug-ins · 1:00 – 2:05
 
 > Look at that first number. In October 2020, Upper Marlboro had 193 registered plug-in vehicles. Six years later it had 1,616. That's 8.4 times as many, including plug-in hybrids.
 >
 > **✂ (shortened)** Big grid connections take years, about five on average for major power projects, so utilities need warning.
 >
 > So what should we prepare for by 2032? We'd ask an AI model to forecast how many people might plug in at different hours under several growth scenarios. A surge at school pickup and steady overnight use could require very different equipment.
+>
+> **★ INTERACTION — predict (ask BEFORE you click to slide 3; slide 3's sub-question shows the answer):**
+> "Before I move on, a quick guess. Which community has more charging sites, wealthy Potomac or majority-Black Upper Marlboro? Hands for Potomac… hands for Upper Marlboro…"
+> *(click to slide 3)*
 
 *If asked:* Berkeley Lab found a ~5-year median for new power projects connecting to the grid (2022). The IEA says 4–8 years for transmission lines. Neither tells us how long one charger takes.
 
-## Slide 3 · Can AI reach underserved communities? · 1:50 – 3:05
+## Slide 3 · Can AI reach underserved communities? · 2:05 – 3:05
 
-> **★ INTERACTION — predict, then reveal.** *(Ask BEFORE the answer is visible. If the slide shows "found more," ask on slide 2 or before clicking forward.)*
-> "Quick guess. Which community has more charging sites, wealthy Potomac or majority-Black Upper Marlboro? Hands for Potomac… hands for Upper Marlboro…"
-> *(pause)* "Most of you guessed what we guessed. We were wrong. Upper Marlboro has twelve sites to Potomac's five."
+> **★ REVEAL:** "Most of you guessed what we guessed. We were wrong. Upper Marlboro has twelve sites to Potomac's five. You can see it in our first sub-question."
 >
 > That raised three questions.
 >
@@ -130,13 +132,15 @@ Then call on **two pairs**, and open the floor.
 
 **"So is there discrimination?"** The counts can't show it either way. Station counts don't tell us waiting times or whether anyone was treated unfairly. That's exactly why we want the second ranking.
 
-**"Did AI pick these sites?"** We couldn't verify that it did, and we can't rule it out. We *can* trace 18 of Upper Marlboro's 38 ports to utility pilots.
+**"Did AI pick these sites?"** The extra sites trace to public utility pilots on government land (18 of 38 ports), not to the market. Slide 16 says that. What we couldn't verify is whether any AI tool was used *inside* those pilots' site choices. *(Slide 16's wording, "not AI or the market," is stronger than the script. Don't claim we proved no AI was involved.)*
 
 **"Why does Upper Marlboro have more?"** Nearly half its ports, 18 of 38, came through utility pilots on government land. Potomac's are all on private networks.
 
-**"Why a ten-minute walk?"** It's the test threshold we'd check with residents: the route, safety after dark, price and hours. It isn't a fixed standard. *(Don't cite a source. The script doesn't have one.)*
+**"Why a ten-minute walk?"** Slide 20 labels it a pilot assumption, not a standard. We'd confirm it with residents: the route, safety after dark, price and hours.
 
 **"What's your actual recommendation?"** Each county runs two rankings with the same sites and budget: one by predicted use, one adding unmet need. Fund the feasible mix that gives the most households without home charging their first usable option, and verify feasibility before funding.
+
+**"Slide 16 says 8 vs. 8 fast ports, but slide 23 says 10 vs. 8. Which is it?"** → Lottie or Jamel. Both are right. There are **10 vs. 8** standard (CCS) fast ports listed, excluding Potomac's 16 Tesla Superchargers. Upper Marlboro's two Largo fast ports were down January–June 2026, so **8 vs. 8 working**, for illustration only.
 
 **"Why did Potomac's numbers change?"** → Jamel. (The Dec 18 download added a Tesla Destination site: 6 sites / 40 ports. Fast count still 24.)
 
@@ -150,11 +154,13 @@ Then call on **two pairs**, and open the floor.
 # Before you present: team checklist
 
 1. **Fix slide 10's notecards.** They're a copy of slide 9's (Phillip and Scott). KJ's slide 10 cards should cover the townhouse quote, **628 of 852 (73.7%)** respondents saying their neighborhood lacks adequate public charging, and the **620** locations Montgomery residents suggested.
-2. **Check slide 3's visual.** If "found more" is on screen, move the prediction question to before you click to it.
+2. **Slide 3 shows the answer on screen** ("Why does Upper Marlboro… have more listed sites"). The poll now runs at the end of slide 2. Don't click forward until the hands are counted.
 3. **Optional teammate interactions** (each one needs a matching cut in that person's section):
    - KJ, slide 9: "Hands up if you'd wait more than 10 minutes for a charger."
    - Jamel, slide 8: "Zero use for six months. Would you assume nobody wants it?" Then reveal it was broken.
 4. **One full timed run-through with a stopwatch.** Confirm you hit 3:45 at the Jamel handoff and 22:00 at the end.
+5. **Slide 16 vs. the script.** The slide says utility pilots, "not AI or the market," gave Upper Marlboro its extra stations. Lottie's script says "we couldn't verify whether AI helped." Agree on one line before presenting. Also, slide 16's "8 vs. 8" doesn't mention the Largo outage. Lottie must say it out loud, or someone will compare it with slide 23 (10 vs. 8).
+6. **Slide 8 label (Jamel's).** The chart is titled "Pepco site uptime," but the Equestrian Center is listed as **BGE** EVsmart on slide 23. If someone asks, it's a labeling slip, not a data problem. Worth a quick check.
 
 # Drill
 
