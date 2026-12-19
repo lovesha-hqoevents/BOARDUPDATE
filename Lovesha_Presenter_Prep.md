@@ -33,7 +33,7 @@ Two neighbors drive EVs. One charges overnight. The other has **20 minutes befor
 
 > Imagine two neighbors who drive electric cars. One parks overnight on the street. The other has twenty minutes between getting off work and picking up a child.
 >
-> **★ INTERACTION — hands up:** "Raise your hand if your car usually sits for hours, overnight or a full shift. … Now, who's usually rushing, with twenty minutes before you have to go? … Keep that in mind. You're one of our two neighbors."
+> **★ INTERACTION — hands up:** "Hands up if you have a driveway or garage where you could plug in a car at home." *(pause)* "Everyone with your hand down: if you bought an electric car tomorrow, where would you charge it tonight? That's who this talk is about."
 >
 > If I put one charger on their block, have I solved the problem for both of them? That's the question behind "Who Gets to Charge?"
 >
@@ -91,7 +91,7 @@ Acronyms if asked: **EVsmart** = utility charging pilot · **NEVI** = National E
 
 ## Slide 20 · Which investment changes a resident's day? · 20:30 – 21:40 · YOUR KEY SLIDE
 
-> Remember our two neighbors, and which one you raised your hand for? One needs a charged car by morning. The other has twenty minutes before pickup.
+> Remember who didn't raise a hand at the start? Our funding rule is built for them. And remember our two neighbors: one needs a charged car by morning, the other has twenty minutes before pickup.
 >
 > **★ INTERACTION — the class votes:** "Same budget, two options. A busy shopping-center lot, or a garage near apartments where renters could charge overnight. Hands for the shopping center… hands for the garage…" *(Ties back to Lottie's slide 17.)*
 >
@@ -117,7 +117,7 @@ Acronyms if asked: **EVsmart** = utility charging pilot · **NEVI** = National E
 
 ## Open with a pair-share (≈1:30)
 
-> ★ "Before questions, thirty seconds. Turn to the person next to you: which of our two neighbors does *your* street serve better, and what's missing?"
+> ★ "Before questions, thirty seconds. Turn to the person next to you: if you got an electric car tomorrow, where would you charge it?"
 
 Then call on **two pairs**, and open the floor.
 
